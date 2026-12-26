@@ -1,0 +1,16 @@
+ResonanceHub v2.5.1 — License & Attribution Notice
+
+This plugin and its source code are licensed under the GNU General Public License
+version 3.0 or later (GPL-3.0-or-later), in full compliance with CommonLibSSE-NG.
+
+See COPYING.txt (and LICENSE.txt) in this archive for the verbatim full text of
+the GNU General Public License v3.0.
+
+Third-Party Libraries & Credits:
+- CommonLibSSE-NG (GPL-3.0): https://github.com/CharmedBaryon/CommonLibSSE-NG
+  Upstream GPL-3.0 license reference: https://github.com/alandtse/CommonLibSSE-NG/blob/ng/COPYING.txt
+- nlohmann/json (MIT): https://github.com/nlohmann/json
+- spdlog / fmt (MIT): https://github.com/gabime/spdlog
+- Dear ImGui (MIT): https://github.com/ocornut/imgui
+
+Complete source code is distributed alongside this mod under Optional Files on Nexus Mods.
